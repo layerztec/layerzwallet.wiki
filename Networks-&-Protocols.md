@@ -30,7 +30,7 @@ Tricorn |   |   | Analysing
 
 Protocol |   |   |  
 -- | -- | -- | --
-BTKN |   |   |  
+BTKN |   |   |  integrated
 Ordinals |   |   |  
 Runes |   |   |  
 BCR20 |   |   |  
